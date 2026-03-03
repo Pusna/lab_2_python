@@ -1,0 +1,12 @@
+pushnia/
+Scripts/
+Include/
+Lib/
+pyvenv.cfg
+
+__pycache__/
+*.pyc
+*.pyo
+
+.DS_Store
+Thumbs.db
